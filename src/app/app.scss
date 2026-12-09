@@ -1,0 +1,24 @@
+:host {
+  display: block;
+  min-height: 100dvh;
+}
+
+.app-root {
+  min-height: 100dvh;
+  background: var(--app-bg);
+  color: var(--text);
+}
+
+.startup-state {
+  min-height: 100dvh;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.error-card {
+  max-width: 28rem;
+}

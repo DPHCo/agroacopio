@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AgroAcopio</string>
+    <string name="title_activity_main">AgroAcopio</string>
+    <string name="package_name">com.danielagroacopio.agroacopio</string>
+    <string name="custom_url_scheme">com.danielagroacopio.agroacopio</string>
+</resources>

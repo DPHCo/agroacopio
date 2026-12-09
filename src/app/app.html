@@ -1,0 +1,16 @@
+<div class="app-root" [attr.data-theme]="data.darkMode() ? 'dark' : 'light'">
+  @if (!data.ready()) {
+    <main class="startup-state"><span class="spinner"></span><p>Cargando AgroAcopio…</p></main>
+  } @else if (data.error()) {
+    <main class="startup-state">
+      <section class="card error-card">
+        <span class="eyebrow">No se pudo iniciar</span>
+        <h1>Problema con los datos locales</h1>
+        <p>{{ data.error() }}</p>
+        <p class="muted">Comprueba el almacenamiento de la aplicación e inténtalo de nuevo.</p>
+      </section>
+    </main>
+  } @else {
+    <router-outlet />
+  }
+</div>
